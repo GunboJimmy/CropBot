@@ -716,7 +716,7 @@ client.on('messageCreate', (message) => {
         "https://i.imgur.com/FG37Xhn.png",
         "https://i.imgur.com/b2mQTCS.mp4",
         "https://i.imgur.com/U0TzrHP.mp4",
-        "https://i.imgur.com/B7aEtyN.mp4",
+        "https://i.imgur.com/B7aEtyN.mp4", //crimbo
         "https://i.imgur.com/p1iHzro.png",
         "https://i.imgur.com/bipyniZ.jpeg",
         "https://i.imgur.com/SKfxpWm.mp4",
@@ -787,6 +787,8 @@ client.on('messageCreate', (message) => {
         replyOrQueue({files: [media[30]]});
     } else if (content.includes("i remember")) {
         replyOrQueue({files: [media[31]]});
+    } else if (content.includes("christmas")) {
+        replyOrQueue({files: [media[26]]});
     }
 
     let shitFuckVariableThatIHate = Math.floor(Math.random() * 100000) + 1;
